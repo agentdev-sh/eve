@@ -70,3 +70,21 @@ minimumReleaseAgeExclude:
   - "@workflow/*"
   - nitro
   - workflow
+namedRegistries:
+  socket-40bc1980: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/266fae1d-0e6c-4225-9b0e-136781fb33e6/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/
+  socket-4cb22b5b: https://patch.socket.dev/patch/npm/tinypool/2.1.0/c7191038-56f2-40cd-a210-b4338f1a46f1/4cb22b5b-8d63-4ee7-9501-40f629141e56/
+  socket-5435d265: https://patch.socket.dev/patch/npm/shell-quote/1.10.0/e4b45f0c-71a2-4bc6-9fe4-0378e1dd2288/5435d265-a4db-4af9-8e1f-95b2dfdfd475/
+  socket-78ad5a8d: https://patch.socket.dev/patch/npm/seroval/1.5.5/3ad24e79-8e4b-43c7-9371-5f115c53a872/78ad5a8d-7f27-44b4-a369-eee04d54dc0f/
+  socket-7e14daca: https://patch.socket.dev/patch/npm/@nuxt/devtools/3.2.4/dda806d8-4128-46e6-9bbd-e3d13190a53c/7e14daca-3042-4dd1-a8cf-eafa7fffe1dc/
+  socket-82d96e39: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/
+  socket-ab193344: https://patch.socket.dev/patch/npm/tar/7.5.7/53440bf1-3882-4cd0-b401-12eac1526e41/ab193344-c881-494f-88a9-cd266c41005f/
+  socket-bc71307e: https://patch.socket.dev/patch/npm/tar/7.5.15/5135126d-68d6-44a1-aa6d-ae72311e2acc/bc71307e-017b-4951-b6d9-61d9da4bd931/
+overrides:
+  '@nuxt/devtools@3.2.4': 'socket-7e14daca:3.2.4'
+  '@simple-git/argv-parser@1.1.1': 'socket-40bc1980:1.1.1'
+  'proxy-addr@2.0.7': 'socket-82d96e39:2.0.7'
+  'seroval@1.5.5': 'socket-78ad5a8d:1.5.5'
+  'shell-quote@1.10.0': 'socket-5435d265:1.10.0'
+  'tar@7.5.15': 'socket-bc71307e:7.5.15'
+  'tar@7.5.7': 'socket-ab193344:7.5.7'
+  'tinypool@2.1.0': 'socket-4cb22b5b:2.1.0'
